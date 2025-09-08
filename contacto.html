@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Librería Camarena</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon" />
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="img/logo.png" alt="Logo de Librería Camarena">
+        </div>
+        <div class="title">
+            <h1>Librería Camarena</h1>
+        </div>
+        <div class="search">
+            <form action="" method="get">
+                <input type="text" class="searchq" name="q" placeholder="Buscar en el catálogo..." required>
+                <button type="submit" class="searchbutton">Buscar</button>
+            </form>
+        </div>
+        <div class="language">
+            <button class="languagebutton">Español-Inglés</button>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="preventas.html">Preventas</a></li>
+            <li><a href="libros.html">Libros</a></li>
+            <li><a href="papeleria.html">Papelería</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Sección con el form y el botón de enviar -->
+        <section class="section-form">
+            <h2 class="h2">Formulario de contacto:</h2>
+            <form class="form" action="submit_contacto.html" method="post">
+                <label for="nombre" class="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" required><br>
+    
+                <label for="correo" class="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" required><br>
+    
+                <label for="telefono" class="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono"><br>
+
+                <label for="motivo" class="motivo">Motivo de la consulta:</label>
+                <select id="motivo" name="motivo" required>
+                    <option value="consulta">Consulta</option>
+                    <option value="sugerencia">Sugerencia</option>
+                    <option value="reclamo">Reclamo</option>
+                    <option value="otro">Otro</option>
+                </select>
+                    
+                <br>
+
+                <label for="asunto" class="asunto">Asunto:</label>
+                <input type="text" id="asunto" name="asunto" required><br>
+    
+                <label for="mensaje" class="mensaje">Mensaje:</label><br>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea><br>
+    
+                <label for="categoria" class="categoria">Categoría (opcional):</label>
+                <input type="text" id="categoria" name="categoria"><br>
+    
+                <label for="pedido" class="pedido">Número de pedido (opcional):</label>
+                <input type="text" id="pedido" name="pedido"><br>
+
+                <label for="archivo" class="archivo">Adjuntar archivo (opcional):</label>
+                <input type="file" id="archivo" name="archivo" accept="image/*,application/pdf">
+                    
+                <br>
+    
+                <button type="submit" class="enviar">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-section">
+            <section>
+                <h3>Contacto</h3>
+                <ul>
+                    <li>Teléfono</li>
+                    <li>Correo</li>
+                    <li><a href="contacto.html">Formulario de contacto</a></li>
+                </ul>
+            </section>
+            <section>
+                <h3>Redes sociales</h3>
+                <ul class="social-icons">
+                    <li><a href="https://twitter.com" target="_blank"><img src="img/twitter.png" alt="Twitter"></a>
+                    <li><a href="https://facebook.com" target="_blank"><img src="img/facebook.png" alt="Facebook"></a>
+                </ul>
+            </section>
+            <section>
+                <h3>Atención al cliente</h3>
+                <p><a href="quienessomos.html">Quiéne somos</a></p>
+            </section>
+            <section class="footer-rights"><p>2024 &copy; Librería Camarena. Todos los derechos reservados</p></section>
+        </div>
+    </footer>
+</body>
+</html>

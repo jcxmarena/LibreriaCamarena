@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Librería Camarena</title>
+        <!-- Link a la hoja de estilos --> 
+        <link rel="stylesheet" href="estilo.css">
+        <!-- Aquí he fijado el logo en formato png como icono de la pestaña -->
+        <link rel="shortcut icon" href="img/logo.png" type="image/x-icon" />
+    </head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="img/logo.png" alt="Logo de Librería Camarena">
+        </div>
+        <div class="title">
+            <h1>Librería Camarena</h1>
+        </div>
+        <div class="search">
+            <form action="" method="get">
+                <input type="text" class="searchq" name="q" placeholder="Buscar en el catálogo..." required>
+                <button type="submit" class="searchbutton">Buscar</button>
+            </form>
+        </div>
+        <div class="language">
+            <button class="languagebutton">Español-Inglés</button>
+        </div>
+    </header>
+    <nav class="nav">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="preventas.html">Preventas</a></li>
+            <li><a href="libros.html">Libros</a></li>
+            <li><a href="papeleria.html">Papelería</a></li>
+        </ul>
+    </nav>
+    <main class="producto">
+        <section>
+            <img  src="img/libro1.JPG" alt="Portada libro ejemplo">
+        </section>
+        <section>
+            <h2 class="product-title">La grieta del silencio</h2>
+            <p>Javier Castillo</p>
+            <div>
+                <p class="producto-p">Editorial:</p>
+                <p>SUMA DE LETRAS</p>
+            </div>
+            <div>
+                <p class="producto-p">Año de edición:</p>
+                <p>2024</p>
+            </div>
+            <div>
+                <p class="producto-p">ISBN:</p>
+                <p>978-84-9129-601-0</p>
+            </div>
+            <div>
+                <p class="producto-p">Paginas:</p>
+                <p>504</p>
+            </div>
+            <div>
+                <p class="producto-p">Encuadernación:</p>
+                <p>Bolsillo</p>
+            </div>
+            <div>
+                <p class="producto-p">Sinopsis:</p>
+                <p class="sinopsis">Un niño de siete años desaparecido Un misterio silenciado durante treinta años ¿Qué sucedió con Daniel Miller? Staten Island, 1981. La bicicleta de Daniel Miller aparece abandonada en las inmediaciones de su casa. No hay rastro del pequeño. Treinta años después, en 2011, la periodista de investigación del Manhattan Press Miren Triggs sigue una pista que la conduce hasta el terrible hallazgo de un cadáver con los labios sellados. Miren Triggs y Jim Schmoer, su antiguo profesor de periodismo, tratarán de descubrir qué vincula ambos casos mientras ayudan a Ben Miller, padre de Daniel y ex inspector del FBI, a reconstruir por última vez la desaparición de su hijo. Se adentrarán así en las profundidades de un enigma lleno de recovecos en los que resuenan las voces del pasado. ¿Qué le sucedió a Daniel? ¿Quién se esconde tras el horrible asesinato? ¿Puede el silencio ser el refugio de la verdad?</p>
+            </div>
+        </section>
+        <section>
+            <p class="product-price">20.80€</p>
+            <p class="product-price">En stock</p>
+            <button class="buybutton" onclick="alert('Producto añadido al carrito')">Añadir a carrito</button>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-section">
+            <section>
+                <h3>Contacto</h3>
+                <ul>
+                    <li>Teléfono</li>
+                    <li>Correo</li>
+                    <li><a href="contacto.html">Formulario de contacto</a></li>
+                </ul>
+            </section>
+            <section>
+                <h3>Redes sociales</h3>
+                <ul class="social-icons">
+                    <li><a href="https://twitter.com" target="_blank"><img src="img/twitter.png" alt="Twitter"></a>
+                    <li><a href="https://facebook.com" target="_blank"><img src="img/facebook.png" alt="Facebook"></a>
+                </ul>
+            </section>
+            <section>
+                <h3>Atención al cliente</h3>
+                <p><a href="quienessomos.html">Quiéne somos</a></p>
+            </section>
+            <section class="footer-rights"><p>2024 &copy; Librería Camarena. Todos los derechos reservados</p></section>
+        </div>
+    </footer>
+</body>
+</html>

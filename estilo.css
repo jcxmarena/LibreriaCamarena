@@ -1,0 +1,612 @@
+/* Estilo por defecto para facilitar el trabajo */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Aseguramos que el padding y el border no aumenten el ancho/alto del elemento */
+    font-family: Arial, sans-serif; /* Fuente predeterminada a usar */
+}
+
+/* Header principal */
+.header {
+    display: flex; /* Habilitamos flexbox para organizar los elementos */
+    flex-wrap: wrap; /* Si un elemento no cabe, lo pasamos a la siguiente línea. Importante porque en pantallas pequeñas perdía el botón de idioma */
+    align-items: center; /* Alineamos verticalmente los elementos */
+    justify-content: space-between; /* Espacio entre los elementos del header */
+    padding: 10px 20px; /* Espacio interno */
+    background-color: #f5f5f5; /* Fondo claro */
+    border-bottom: 2px solid #ddd; /* Línea inferior para separar el header del contenido */
+}
+
+/* Logo */
+.logo img {
+    height: 50px; /* Altura fija para el logo, así lo reducimos */
+    width: auto; /* Mantenemos las proporciones originales para evitar distorsiones */
+}
+
+/* Título al lado del logo */
+.title h1 {
+    font-size: 1.5em; /* Tamaño del texto */
+    color: #333; /* Color oscuro */
+    margin-left: 10px; /* Espacio entre el logo y el título */
+    font-weight: bold; /* Negrita */
+    text-align: center; /* Centramos el título */
+}
+
+/* Barra de búsqueda */
+.search {
+    flex-grow: 1; /* Hace que la barra de búsqueda ocupe todo el espacio disponible */
+    display: flex; /* Usamos flexbox para alinear el elemento */
+    justify-content: center; /* Movemos el elemento al centro */
+    margin-top: 10px; /* Separación sobre todo para pequeñas pantallas */
+}
+
+/* Campo de entrada de texto para la búsqueda */
+.searchq {
+    padding: 5px 10px; /* Se agranda un poco */
+    font-size: 1em; /* Tamaño del texto */
+    border: 1px solid #ccc; /* Borde de 1px claro */
+    border-radius: 5px; /* Borde redondeado */
+    max-width: 350px; /* Ancho maximo */
+    width: 350px; /* Ancho fijo del elemento */
+}
+
+/* Botón de búsqueda */
+.searchbutton {
+    padding: 5px 15px; /* Se agranda un poco */
+    font-size: 1em; /* Tamaño del texto */
+    color: white; /* Texto en blanco */
+    background-color: #333; /* Fondo oscuro */
+    border: none; /* Elimina un borde grueso que aparece */
+    border-radius: 5px; /* Bordes redondeados */
+    cursor: pointer; /* Cambia el cursor a una mano al pasar por encima */
+}
+
+/* Hover del botón de búsqueda */
+.searchbutton:hover {
+    background-color: #555; /* Fondo más claro al pasar el ratón */
+}
+
+/* Botón de idioma */
+/* Mismo estilo que el botón de búsqueda pero en color azul para diferenciarlo */
+.languagebutton {
+    padding: 5px 15px; /* Se agranda un poco */
+    font-size: 1em; /* Tamaño del texto */
+    color: white; /* Texto en blanco */
+    background-color: #007bff; /* Fondo azul */
+    border: none; /* Elimina un borde grueso que aparece */
+    border-radius: 5px; /* Bordes redondeados */
+    cursor: pointer; /* Cambia el cursor a una mano al pasar por encima */
+}
+
+/* Hover del botón de idioma */
+.languagebutton:hover {
+    background-color: #0056b3; /* Fondo azul más oscuro al pasar el ratón */
+}
+
+
+
+/* ------------------------------------------------------------------------ */
+
+
+
+/* Menú de navegación */
+.nav {
+    background-color: #333; /* Mismo color que el título */
+    padding: 10px 0; /* Espacio vertical */
+    text-align: center; /* Centramos el contenido */
+}
+
+/* Estilo de la lista ul */
+.nav ul {
+    list-style: none; /* Eliminamos los puntos de la lista */
+    margin: 0; /* Eliminamos el margen */
+    padding: 0; /* Eliminamos el padding */
+    display: flex; /* Usamos flexbox para organizar los elementos en fila */
+    flex-wrap: wrap; /* Permite que los elementos se ajusten a la pantalla */
+    justify-content: center; /* Centramos los elementos */
+    gap: 20px; /* Espacio entre elementos del menú */
+}
+
+/* Estilo de los enlaces */
+.nav a {
+    text-decoration: none; /* Eliminamos el subrayado*/
+    color: white; /* Texto en blanco */
+    font-size: 1.1em; /* Tamaño del texto */
+    font-weight: bold; /* Texto en negrita */
+    padding: 5px 15px; /* Espacio interno */
+    border-radius: 5px; /* Bordes redondeados */
+}
+
+/* Resaltado al pasar el ratón sobre los enlaces */
+.nav a:hover {
+    background-color: #555; /* Color más claro al pasar el ratón */
+}
+
+
+
+/* ---------------------------------------------------------------------------------------- */
+
+
+
+/* Sección de encabezado/banner */
+.banner {
+    display: flex; /* Usamos flexbox para organizar la disposición de los elementos */
+    justify-content: center; /* Centramos horizontalmente*/
+    align-items: center; /* Centramos verticalmente */
+    margin: 20px auto; /* Márgen superior e inferior */
+    padding: 10px; /* Espacio interno alrededor */
+    width: 100%; /* El banner ocupa el ancho total disponible */
+}
+
+/* Imagen del banner */
+.banner img {
+    max-width: 100%; /* Ajustamos la imagen al ancho del contenedor */
+    max-height: 300px; /* Altura maxima */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Efecto sombra suave */
+}
+
+
+/* ------------------------------------------------------------------------------------------ */
+
+
+
+/* Main */
+main {
+    padding: 20px; /* Espacio interno */
+    display: flex; /* Usamos flexbox para organizar la disposición de los elementos */
+    flex-direction: column; /* Organizamos los elementos en columna, uno debajo de otro */
+    gap: 40px; /* Espacio entre secciones */
+}
+
+/* Estilo para cada sección dentro del main */
+.store-section {
+    display: flex; /* Usamos flexbox para organizar la disposición de los elementos */
+    flex-direction: column; /* Organizamos los elementos en columna, uno debajo de otro */
+    gap: 20px; /* Espacio entre el título y los artículos */
+}
+
+/* Estilo para cada conjunto de artículos */
+.articles-container {
+    display: grid; /* Activamos grid para organizar los elementos en una cuadrícula */
+    grid-template-columns: repeat(4, 1fr); /* 4 columnas para los artículos */
+    gap: 20px; /* Espacio entre los artículos */
+}
+
+/* Estilo para los títulos de las secciones */
+.h2 {
+    font-size: 24px; /* Tamaño del texto */
+    text-align: left; /* Alineamos el texto a la izquierda */
+    margin: 0; /* Eliminamos márgenes extra */
+}
+
+/* Estilo para los artículos dentro de cada sección */
+main section article {
+    background-color: #fff; /* Fondo blanco */
+    border: 1px solid #ddd; /* Borde suave */
+    border-radius: 10px; /* Bordes redondeados */
+    padding: 5px; /* Espacio interno */
+    display: flex; /* Organizamos el contenido con flex*/
+    flex-direction: column; /* Organizamos los elementos en columna */
+    align-items: center; /* Centramos los elementos horizontalemente */
+    gap: 15px; /* Espacio entre imagen y texto */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+/* Estilo para las imágenes de los artículos */
+main section article img {
+    max-width: 100px; /* Tamaño máximo de la imagen */
+    border-radius: 5px; /* Bordes redondeados */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1); /* Sombra sutil */
+}
+
+/* Estilo para el botón de explorar más, es el mismo que el de buscar */
+.knowmorebutton {
+    padding: 5px 15px; /* Se agranda un poco */
+    font-size: 1em; /* Tamaño del texto */
+    color: white; /* Texto en blanco */
+    background-color: #333; /* Fondo oscuro */
+    border: none; /* Elimina un borde grueso que aparece */
+    border-radius: 5px; /* Bordes redondeados */
+    cursor: pointer; /* Cambia el cursor a una mano al pasar por encima */
+
+}
+
+/* Estilo Hover del botón de explorar más */
+.knowmorebutton:hover {
+    background-color: #555; /* Fondo más claro al pasar el ratón */
+}
+
+/* Estilo para el botón de comprar, es el mismo que el de buscar pero en verde */
+.buybutton {
+    padding: 5px 15px; /* Se agranda un poco */
+    font-size: 1em; /* Tamaño del texto */
+    color: white; /* Texto en blanco */
+    background-color: #2a7a2a; /* Fondo verde */
+    border: none; /* Elimina un borde grueso que aparece */
+    border-radius: 5px; /* Bordes redondeados */
+    cursor: pointer; /* Cambia el cursor a una mano al pasar por encima */
+}
+
+/* Estilo Hover del botón de comprar */
+.buybutton:hover {
+    background-color: #1e5b1e; /* Fondo más oscuro al pasar el ratón */
+}
+
+/* Estilo para los titulos de los productos */
+.product-title {
+    font-weight: bold; /* Texto en negrita */
+    text-transform: uppercase; /* Texto en mayusculas */
+}
+
+/* Estilo para el precio de los productos */
+.product-price {
+    color: #2a7a2a; /* Texto en verde */
+    font-weight: bold; /* Texto en negrita */
+}
+
+
+/* ------------------------------------------------------------------------------ */
+
+
+
+/* Footer */
+
+.footer {
+    background-color: #333; /* Fondo oscuro */
+    color: white; /* Texto en blanco */
+    text-align: center; /* Centrar¡mos texto dentro del footer */
+    padding: 10px; /* Espacio interno */
+    margin-top: 20px; /* Separación del contenido superior */
+}
+
+/* Estilo para el contenedor de todos los section */
+.footer-section {
+    display: flex; /* Usamos flexbox para la organización */
+    justify-content: space-around; /* Centramos las secciones */
+    align-items: flex-start; /* Alineamos los elementos al inicio verticalmente */
+    flex-wrap: wrap; /* Permitimos que las secciones se ajusten en varias filas si es necesario */
+    margin-bottom: 20px; /* Espacio inferior para separar del contenido final */
+}
+
+/* Estilo para cada sección */
+.footer-section section {
+    width: 30%; /* Cada sección ocupa el 30% del ancho */
+    text-align: center; /* Texto centrado */
+}
+
+/* Estilo para los h3 */
+.footer-section section h3 {
+    font-size: 1.2em; /* Tamaño del título */
+    margin-bottom: 10px; /* Espacio inferior para separar el contenido */
+}
+
+/* Estilo para la lista ul */
+.footer-section ul {
+    list-style: none; /* Eliminamos los puntos de la lista */
+    padding: 0; /* Eliminamos el padding */
+}
+
+/* Estilo para cada elemento de la lista */
+.footer-section ul li {
+    margin-bottom: 8px; /* Espacio entre los elementos de la lista */
+}
+
+/* Estilo para los enlaces */
+.footer-section a {
+    text-decoration: none; /* Eliminamos el subrayado de los enlaces */
+    color: white; /* Color blanco */
+}
+
+/* Estilo al pasar el ratón sobre los enlaces */
+.footer-section a:hover {
+    text-decoration: underline; /* Se subraya */
+}
+
+/* Redes sociales */
+.social-icons li {
+    display: inline-block; /* Mostramos las imagenes en una línea */
+    margin-right: 10px; /* Espacio entre las imagenes*/
+}
+
+/* Estilo para las imagenes */
+.social-icons img {
+    width: 24px; /* Tamaño para las imágenes */
+}
+
+/* Estilo al pasar el ratón sobre las imágenes */
+.social-icons img:hover {
+    transform: scale(1.2); /* Se aumenta ligeramente */
+}
+
+/* Derechos reservados */
+.footer-rights {
+    border-top: 1px solid #555; /* Línea superior */
+    margin-top: 20px; /* Margen superior */
+    padding-top: 10px; /* Espacio superior del texto */
+    font-size: 0.9em; /* Tamaño del texto */
+    color: #aaa; /* Color gris claro por ser un texto secundario */
+    text-align: center; /* Centramos el texto */
+}
+
+
+
+
+/* -------------------------------------------------------------------------------------------------- */
+
+
+/* Ajustes responsive mediante un media querie que se ajusta al tamaño de la pantalla*/
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column; /* Apila los elementos en columna. Quedará mejor si integramos el botón de buscar con algún icon */
+    }
+
+    .search {
+        margin-top: 10px; /* Espacio superior */
+    }
+
+    .nav ul {
+        flex-direction: column; /* Menú vertical en pantallas pequeñas. Aunque realmente se podría dejar todos en una fila horizontal porque son muy pocos elementos */
+    }
+
+    .banner img {
+        max-height: 200px; /* Se ajusta el tamaño del banner para que sea más pequeño */
+    }
+
+    .footer-section section {
+        width: 100%; /* Cada sección ocupa toda la fila */
+    }
+
+    .articles-container {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Ajusta columnas automáticamente sobre todo para las pantallas pequeñas */
+    }
+}
+
+
+/* ----------------------------------------------------------------------------------------------------------- */
+
+
+/* Formulario */
+
+.section-form {
+    max-width: 600px; /* Ancho máximo del formulario */
+    margin: 20px auto; /* Centramos horizontalmente */
+    padding: 20px; /* Espacio interno */
+    background-color: #f9f9f9; /* Fondo claro */
+    border: 1px solid #ddd; /* Borde sutil */
+    border-radius: 10px; /* Bordes redondeados */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra */
+}
+
+/* Estilo para el título */
+.section-form h2 {
+    font-size: 1.5em; /* Tamaño del título */
+    margin-bottom: 20px; /* Espacio inferior */
+    text-align: center; /* Centramos el título */
+}
+
+/* Estilo para las etiquetas del formulario */
+.nombre, .correo, .telefono, .motivo, .asunto, .mensaje, .categoria, .pedido, .archivo {
+    display: block; /* Cada elemento ocupa una línea completa */
+    margin-bottom: 5px; /* Espacio entre la etiqueta y el campo */
+    font-weight: bold; /* Texto en negrita */
+}
+
+/* Estilo para los campos de entrada */
+#nombre, #correo, #telefono, #motivo, #asunto, #mensaje, #categoria, #pedido, #archivo {
+    width: 100%; /* Se ocupa todo el ancho disponible */
+    padding: 10px; /* Espacio interno */
+    margin-bottom: 15px; /* Espacio inferior */
+    border: 1px solid #ccc; /* Borde de los campos */
+    border-radius: 5px; /* Bordes redondeados */
+    font-size: 1em; /* Tamaño de texto */
+}
+
+/* Botón de enviar */
+.enviar {
+    background-color: #2a7a2a; /* Fondo verde */
+    color: white; /* Texto blanco */
+    border: none; /* Sin borde */
+    padding: 10px 20px; /* Espacio interno */
+    border-radius: 5px; /* Borde redondeado */
+    font-size: 1em; /* Tamaño del texto */
+    cursor: pointer; /* Mostrar cursor de mano */
+}
+
+/* Hover en el botón */
+.enviar:hover {
+    background-color: #1e5b1e; /* Fondo más oscuro al pasar el ratón */
+}
+
+
+/* -------------------------------------------------------------------------------------------------- */
+
+
+
+/* Estilo general del main para queienessomos.html */
+.quienessomos {
+    max-width: 800px; /* Ancho máximo para el contenido */
+    margin: 20px auto; /* Centrar el main horizontalmente */
+    padding: 10px; /* Espacio interno */
+    text-align: justify; /* Justificamos texto */
+}
+
+/* Estilo para los titulos */
+.quienessomos section h2 {
+    text-align: left; /* Texto a la izquierda */
+    font-weight: bold; /* Texto en negrita */
+    margin-bottom: 5px; /* Espacio inferior entre el título y el contenido */
+}
+
+/* Estilo para los párrafos */
+.quienessomos section p {
+    line-height: 1.5; /* Mejora la legibilidad del texto */
+    margin-bottom: 5px; /* Espacio inferior entre el título y el contenido */
+}
+
+/* Estilo para el mapa */
+.quienessomos section div iframe {
+    display: block; /* iframe como bloque */
+    margin: 0 auto; /* Centramos el mapa */
+    border-radius: 10px; /* Bordes redondeados */
+}
+
+/* Estilo para las imágenes */
+.quienessomos section img {
+    display: block; /* Aseguramos que la imagen se comporte como un bloque */
+    margin: 20px auto; /* Centramos las imagenes */
+    max-width: 100%; /* Que ocupe el ancho del contenedor */
+    height: auto; /* Mantenemos proporciones */
+    border-radius: 10px; /* Bordes redondeados */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Sombra suave para destacar */
+}
+
+/* Estilos Responsivos */
+@media (max-width: 768px) {
+    .quienessomos section div iframe {
+        max-width: 100%; /* El mapa ocupa todo el ancho disponible */
+        height: 300px; /* Altura fija para pantallas pequeñas */
+    }
+
+    .quienessomos section img {
+        max-width: 100%; /* Las imágenes se adaptan al ancho del contenedor */
+        height: auto; /* Mantenemos proporciones */
+    }
+}
+
+
+/* --------------------------------------------------------------------------------------------------- */
+
+
+
+/* Estilo para el apartado main de producto.html */
+.producto {
+    max-width: 1200px; /* Ancho máximo del contenido */
+    margin: 0 auto; /* Centramos horizontalmente */
+    padding: 20px; /* Espacio interno */
+    display: grid; /* Activamos el grid */
+    grid-template-columns: 1fr 2fr 1fr; /* Tres columnas: imagen, contenido, precio */
+    gap: 20px; /* Espacio entre las columnas */
+    align-items: start; /* Alineamos los elementos verticalmente al inicio */
+}
+
+/* Estilo para la portada */
+.producto img {
+    max-width: 100%; /* La imagen ocupa el ancho disponible */
+    height: auto; /* Mantenemos la proporción de la imagen */
+    border-radius: 10px; /* Bordes redondeados */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Sombra ligera */
+}
+
+/* Columna central para el contenido */
+.producto section {
+    display: flex; /* Flexbox para la organización */
+    flex-direction: column; /* Organizamos el contenido en columna */
+    grid-template-columns: repeat(3, 1fr); /* Tres columnas para el contenido */
+    gap: 10px; /* Espacio entre los elementos */
+}
+
+/* Información general */
+.producto-p {
+    font-weight: bold; /* Texto en negrita */
+    margin-bottom: 5px; /* Espacio inferior */
+}
+
+.sinopsis {
+    text-align: justify; /* Justificamos el texto */
+}
+
+/* Estilos Responsivos */
+@media (max-width: 1024px) {
+    .producto {
+        grid-template-columns: 1fr 1fr; /* Dos columnas en pantallas medianas */
+    }
+}
+
+@media (max-width: 768px) {
+    .producto {
+        grid-template-columns: 1fr; /* Una columna en pantallas pequeñas */
+    }
+
+    .producto img {
+        margin: 0 auto; /* Centramos la imagen en pantallas pequeñas */
+    }
+
+    .producto section {
+        align-items: center; /* Centramos el contenido */
+        text-align: center; /* Alineamos texto al centro */
+    }
+}
+
+
+
+/* ---------------------------------------------------------------------- */
+
+
+/* Sección de historia detrás de nuestros productos */
+.product-back {
+    display: flex; /* Usamos flexbox para organizar los elementos en una fila */
+    gap: 20px; /* Espacio estre cada elemento */
+    justify-content: center; /* Centramos los elementos */
+} 
+
+/* Estilo para cada apartado */
+.product-div {
+    position: relative; /* Permite la disposición relativa */
+    width: 250px; /* Ancho fijo para cada apartado */
+    height: 350px; /* Alto fijo para cada apartado */
+    overflow: hidden; /* Oculta el contenido que exceda el tamaño del apartado de esta forma ocultamos el texto */
+    cursor: pointer; /* Cambia el cursor en forma de mano cuando pasamos por encima */
+}
+
+/* Estilo en la imagen */
+.product-div img {
+    width: 100%; /* La imagen ocupa todo el ancho de la tarjeta */
+    height: 100%; /* La imagen ocupa todo el alto de la tarjeta */
+    object-fit: cover; /* La imagen se ajusta a la tarjeta */
+}
+
+/* Estilo al pasar el ratón sobre cada imágen */
+.product-div:hover img {
+    transform: scale(1.1); /* Se amplia la imagen */
+}
+
+/* Estilo para mostrar el texto */
+.product-div .effect {
+    position: absolute; /* Posicionamos el texto de manera absoluta */
+    top: 0; /* Iniciamos la posición en la parte superior */
+    left: 0; /* Iniciamos la posición en la parte izquierda */
+    width: 100%; /* El texto ocupa todo el ancho de la tarjeta */
+    height: 100%; /* El texto ocupa todo el alto de la tarjeta */
+    background: rgba(0, 0, 0, 0.7); /* Color de fondo oscuro */
+    color: white; /* Color del texto */
+    display: flex; /* Usamos flexbox para organizar los elementos en una fila */
+    flex-direction: column; /* Alineamos los elementos en columna */
+    justify-content: center; /* Centramos los elementos */
+    align-items: center; /* Centramos los elementos */
+    text-align: center; /* Centramos el texto */
+    opacity: 0; /* Inicialmente el texto no se muestra */
+}
+
+/* Al pasar el ratón es cuando se muestra */
+.product-div:hover .effect {
+    opacity: 1; /* Mostramos la superposición */
+}
+/* Estilo del contenedor del botón explorar más */
+.knowmore {
+    text-align: center; /* Centramos el texto */
+}
+/* Estilo del botón explorar más, igual que el de buscar */
+.knowmoreproductbutton {
+    padding: 5px 15px; /* Se agranda un poco */
+    font-size: 1em; /* Tamaño del texto */
+    color: white; /* Texto en blanco */
+    background-color: #333; /* Fondo oscuro */
+    border: none; /* Elimina un borde grueso que aparece */
+    border-radius: 5px; /* Bordes redondeados */
+    cursor: pointer; /* Cambia el cursor a una mano al pasar por encima */
+}
+/* Estilo del botón explorar más al pasar el ratón por encima */
+.knowmoreproductbutton:hover {
+    background-color: #555; /* Cambia el color de fondo al pasar por encima */
+}
+
